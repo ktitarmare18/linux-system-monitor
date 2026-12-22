@@ -1,0 +1,22 @@
+======================================
+      LINUX SYSTEM HEALTH REPORT
+======================================
+Date          : Tue Dec 22 15:20:02 UTC 2026
+Hostname      : ip-172-31-7-17
+Operating OS  : Ubuntu 26.04.1 LTS
+--------------------------------------
+CPU Usage     : 2%
+RAM Usage     : 21%
+RAM Total     : 1.9Gi
+RAM Available : 1.5Gi
+Disk Usage    : 34%
+Disk Total    : 6.7G
+Disk Available: 4.4G
+Load Average  :  0.00, 0.00, 0.00
+Network       : CONNECTED
+SSH Service   : RUNNING
+--------------------------------------
+CPU Status: NORMAL
+Memory Status: NORMAL
+Disk Status: NORMAL
+======================================
